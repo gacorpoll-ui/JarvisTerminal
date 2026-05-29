@@ -1,0 +1,15 @@
+{
+  "buka": "Membuka aplikasi sistem",
+  "git": "Kontrol repository GitHub",
+  "volume": "Mengatur suara laptop",
+  "enkripsi": "Mengunci file rahasia",
+  "audit": "Cek keamanan proyek",
+  "screenshot": "Mengambil tangkapan layar",
+  "status": "Cek status sistem CPU/RAM/Disk",
+  "baterai": "Cek status baterai laptop",
+  "waktu": "Menampilkan waktu dan tanggal",
+  "memory_engine": "Menyimpan & mengingat fakta (session + persistent)",
+  "ingat": "Simpan fakta dengan 'ingat X adalah Y'",
+  "recall": "Ambil fakta dengan 'apa itu X' atau 'kamu ingat X'",
+  "lupakan": "Hapus fakta dengan 'lupakan X'"
+}

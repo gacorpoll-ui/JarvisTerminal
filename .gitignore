@@ -1,0 +1,23 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local user/system files
+.env
+*.log
+
+# Large offline voice models
+voices/alan.onnx
+
+# Local session and persistent fact memory stores
+jarvis_memory.json
+jarvis_facts.json
+test_speech.mp3
+
+# SECURITY CRYPTOGRAPHIC VAULTS & KEYS (MUST NEVER BE PUBLIC!)
+jarvis_vault.key
+*.key
