@@ -132,6 +132,6 @@ Open **`http://localhost:8080`** in your browser to view the Satellite HUD map c
 
 <div align="center">
 
-*Design inspired by modern HUD aesthetics. Developed with 💙 by Antigravity.*
+*Design inspired by modern HUD aesthetics. Developed with 💙 by Punokawan.*
 
 </div>
